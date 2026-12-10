@@ -4,16 +4,7 @@ Mondoze Mac 独立服务器提供 Mac mini 和 Mac Studio 系列，其中 Mac mi
 2.	AI Agent： 使用 Python、Node.js 开发及运行 AI Agent 和自动化程序。
 3.	AI Automation： 自动处理文档、生成摘要、整理数据及执行日常任务。
 4.	Multi-Agent 系统： 结合 ChatGPT 与 Claude，建立多模型协作工作流程。
-Mac mini 适合一般 AI 开发、API 整合及自动化任务；Mac系列
-
-Mac mini M4	10核	10核	16 GB	256GB	不限流量	$86.13/月	立即购买
-
-
-Mac mini M5 Pro	15核	16核	24 GB	512GB	不限流量	$399/月	立即购买
-
-Mac Studio M5 Max	18 核	32核	36 GB	512GB	不限流量	$599/月	立即购买
-
-Mac Studio M5 Ultra	30 核	64核	96 GB	1 TB	不限流量	$1299/月	立即购买
+Mac mini 适合一般 AI 开发、API 整合及自动化任务；Mac Studio 则提供更高的硬件性能与统一内存配置，适用于较复杂的 AI 开发及计算需求。
 
 | 套餐        | CPU  | GPU  | 内存  | 硬盘   |  带宽   |  IPv4 |  购买链接 |
 |------------|------|-------|-------|--------|--------|------|-----------|---------|
