@@ -1,0 +1,28 @@
+Mondoze Mac 独立服务器提供 Mac mini 和 Mac Studio 系列，其中 Mac mini M6 采用 Apple Silicon 硬件，配置包括 12 核 CPU、12 核 GPU、16GB 统一内存及 256GB SSD 存储空间，并提供不限流量服务。设备部署于马来西亚数据中心，支持通过远程桌面、DeskIn 或 SSH 进行远程连接，可用于运行 ChatGPT、Claude 等 AI 工具及相关开发程序。
+主要应用场景包括：
+1.	ChatGPT 与 Claude API： 整合 OpenAI 和 Anthropic API，开发 AI 助手及智能应用。
+2.	AI Agent： 使用 Python、Node.js 开发及运行 AI Agent 和自动化程序。
+3.	AI Automation： 自动处理文档、生成摘要、整理数据及执行日常任务。
+4.	Multi-Agent 系统： 结合 ChatGPT 与 Claude，建立多模型协作工作流程。
+Mac mini 适合一般 AI 开发、API 整合及自动化任务；Mac系列
+
+Mac mini M4	10核	10核	16 GB	256GB	不限流量	$86.13/月	立即购买
+
+
+Mac mini M5 Pro	15核	16核	24 GB	512GB	不限流量	$399/月	立即购买
+
+Mac Studio M5 Max	18 核	32核	36 GB	512GB	不限流量	$599/月	立即购买
+
+Mac Studio M5 Ultra	30 核	64核	96 GB	1 TB	不限流量	$1299/月	立即购买
+
+| 套餐        | CPU  | GPU  | 内存  | 硬盘   |  带宽   |  IPv4 |  购买链接 |
+|------------|------|-------|-------|--------|--------|------|-----------|---------|
+| Mac mini M6| 12核  | 12核   | 16 GB |256GB | 不限流量 | 1个  |   [购买链接](https://www.mondoze.com/mac-mini-m6) |
+| Mac mini M4	| 10核 | 10核	| 16 GB	| 256GB	| 不限流量	|1 个| [购买链接](https://www.mondoze.com/cloud-mac-mini) |
+| Mac Studio M5 Max| 18核  | 32核   | 36GB | 512GB | 不限流量 | 1个  | [购买链接](https://www.mondoze.com/mac-studio-m5-max-m5-ultra) |
+| Mac Studio M5 Ultra | 30核  | 64核   | 96GB | 1TB | 不限流量 | 1个  |  [购买链接](https://www.mondoze.com/mac-studio-m5-max-m5-ultra) |
+
+
+TOS: https://www.mondoze.com/terms
+AUP: https://www.mondoze.com/terms/privacy-policy
+
